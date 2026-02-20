@@ -1,0 +1,12 @@
+# En tu computadora, dentro de la carpeta dist:
+C:\Users\fdelosreyes\Downloads\Kimi_Agent_Actualización de contacto.zip\app\dist
+
+# Inicializar git
+git init
+git add .
+git commit -m "Primer commit"
+
+# Conectar con GitHub (reemplazá TU_USUARIO con tu nombre de usuario)
+git remote add origin https://github.com/Ppulsourbanoar-boop/pulsourbano-ar.git
+git branch -M main
+git push -u origin main
